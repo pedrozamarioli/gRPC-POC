@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+import "google/protobuf/timestamp.proto";
+
+option csharp_namespace = "GrpcPoc";
+
+package GrpcPoc;
+
+service EntityService {
+  rpc PostToSignalR (EntityUpdatedEventRequest) returns (EntityUpdatedEventResponse);
+  rpc PostToAnalytics (EntityUpdatedEventRequest) returns (EntityUpdatedEventResponse);
+}
+
+message EntityUpdatedEventRequest {
+  string action = 1;
+  string entity_type = 2;
+  int32 entity_id = 3;
+  google.protobuf.Timestamp event_time = 4;
+  int32 person_id = 5;
+  string json = 6;
+}
+
+message EntityUpdatedEventResponse {
+  string message = 1;
+  bool success = 2;
+}

@@ -1,0 +1,39 @@
+.mainDiv {
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+fieldset {
+  margin-bottom: 50px;
+  padding: 20px;
+}
+
+.submit-group-button {
+  margin-left: 10px;
+  margin-bottom: 10px;
+}
+
+.div-post-section {
+  margin-bottom: 15px;
+}
+
+.label-post-section {
+  display: inline-block;
+  width: 150px;
+}
+
+.label-group-to-subscribe {
+  display: inline-block;
+  width: 215px;
+}
+
+.missing-group {
+  color: red;
+  margin-left: 10px;
+}
+
+.message-box {
+  width: 900px;
+  height: 100px;
+  margin-left: 215px;
+}
